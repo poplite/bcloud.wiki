@@ -1,14 +1,13 @@
 简介
 -------
-`auth.json`是 bcloud 储存授权信息的文件，位于`～/.cache/bcloud/帐号名/tmp`文件夹。
+`auth.json`是 bcloud 临时储存授权信息的文件，位于`～/.cache/bcloud/帐号名/tmp`文件夹。
 
-登录成功后，bcloud 将从百度服务器获得的 cookie 和 token 转成 JSON 字符串，然后写入到对应账户文件夹里的`auth.json`。如果选择“使用缓存登录”，bcloud 直接从`auth.json`读取授权信息，不进行登录操作。
+登录成功后，bcloud 将从百度服务器获得的 cookie 和 token 转成 JSON 字符串，然后写入到对应账户文件夹里的`auth.json`中。如果登录时选择“使用缓存登录”，bcloud 会直接从`auth.json`读取授权信息，不进行登录操作。
 
 `auth.json`的有效期暂时设定为6个月。
 
 文件结构
 -------
-`auth.json`文件的结构: 
 
     [cookie_str, token_dict]
 
